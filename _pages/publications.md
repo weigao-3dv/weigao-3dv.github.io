@@ -5,6 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
+1. Sheng Han, **Wei Gao\***, Zhanyi Hu, AdaArc: Adaptive Weighted Bidirectional Angular Margin Loss for Single-Stage Large-Scale Visual Place Recognition. *Machine Learning*, 115, 2026.
 1. Zengmao Wang, Qifei Tang, **Wei Gao\***, Shuhan Shen, SRIF: A Safer Ranking Inference Framework for Diffusion Policy Models without Retraining, *IEEE Robotics and Automation Letters*, 11(1), 25-32, 2026.
 1. Qifei Tang, Zengmao Wang, **Wei Gao\***, MATdiff: Learning diffusion policy with multi-auxiliary task for mobile robot visual exploration, *Robotics and Autonomous Systems*, 195, 2026.
 1. Zengmao Wang, Hao Hu, **Wei Gao\***, Shuhan Shen, Causal Enhanced Autoregressive Model for Monocular Image-Goal Navigation in Unknown Map Environment. *IEEE Robotics and Automation Letters*, 10(8), 8364-8371, 2025.
